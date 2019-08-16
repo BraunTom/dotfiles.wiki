@@ -1,5 +1,5 @@
 ```
-git clone --separate-git-dir=~/.dotfiles https://github.com/anandpiyer/.dotfiles.git tmpdotfiles
+git clone --separate-git-dir=~/.dotfiles https://github.com/BraunTom/dotfiles.git tmpdotfiles
 rsync --recursive --verbose --exclude '.git' tmpdotfiles/ ~/
 rm -r tmpdotfiles
 ```
