@@ -4,4 +4,4 @@ rsync --recursive --verbose --exclude '.git' tmpdotfiles/ ~/
 rm -r tmpdotfiles
 ```
 
-Note: You have to manually replay ~ with the absolute path to your home directory
+Note: You have to manually replace ```~``` with the absolute path to your home directory
