@@ -3,3 +3,5 @@ git clone --separate-git-dir=~/.dotfiles https://github.com/BraunTom/dotfiles.gi
 rsync --recursive --verbose --exclude '.git' tmpdotfiles/ ~/
 rm -r tmpdotfiles
 ```
+
+Note: You have to manually replay ~ with the absolute path to your home directory
